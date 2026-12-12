@@ -42,8 +42,8 @@
 	"devDependencies": {
 		"eslint": "^9.28.0",
 		"globals": "^17.0.0",
-		"stylelint": "^14.7.0",
-		"stylelint-order": "^5.0.0",
+		"stylelint": "^18.2.0",
+		"stylelint-order": "^9.0.0",
 		"web-push-testing": "^1.1.1"
 	}
 }
